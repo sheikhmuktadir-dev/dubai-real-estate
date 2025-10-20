@@ -1,0 +1,13 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "title": "Test Apartment",
+      "type": "Apartment",
+      "price": 1000,
+      "location": "Test City",
+      "image": "https://via.placeholder.com/300",
+      "description": "Test description"
+    }
+  ]
+}
